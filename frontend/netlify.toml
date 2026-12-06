@@ -4,8 +4,7 @@
 
 [build.environment]
   NODE_VERSION = "20"
-  # Set NEXT_PUBLIC_API_URL in Netlify Site Settings -> Environment variables
-  # Example: https://ai-career-copilot-api.onrender.com/api/v1
+  NEXT_PUBLIC_API_URL = "https://ai-career-copilot-api-1zw6.onrender.com/api/v1"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
